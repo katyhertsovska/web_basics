@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk-ua">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device width, initial-scale=1.0" />
+    <title>Моя перша HTML-форма</title>
+  </head>
+
+  <body>
+    <h1>Моя перша HTML-форма</h1>
+    <form action="https://httpbin.org/post" method="POST">
+      <!-- спосіб 1, з використанням id -->
+      <p>
+        <label for="name">Ім'я:</label>
+        <input type="text" id="name" name="name" />
+      </p>
+      <!-- спосіб 2, з огортанням input -->
+      <p>
+        <label>
+          Дата народження:
+          <input type="date" name="birthdate" />
+        </label>
+      </p>
+
+      <p>
+        <label>
+          Імейл:
+          <input type="email" name="email" />
+        </label>
+      </p>
+
+      <p>
+        <label>
+          Повідомлення:
+          <input type="text" name="message" />
+        </label>
+      </p>
+
+      <fieldset>
+        <legend>Ваші улюблені напої?</legend>
+        <label> <input type="checkbox" name="drink" value="tea" /> Чай </label>
+
+        <label>
+          <input type="checkbox" name="drink" value="soda" /> Газировка
+        </label>
+
+        <label>
+          <input type="checkbox" name="drink" value="coffe" /> Кава
+        </label>
+
+        <label>
+          <input type="checkbox" name="drink" value="water" /> Вода
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Моя національність</legend>
+        <label
+          ><input type="radio" name="nationality" value="ukrainian" />
+          Українець</label
+        >
+        <label
+          ><input type="radio" name="nationality" value="british" />
+          Британець</label
+        >
+        <label
+          ><input type="radio" name="nationality" value="german" />
+          Німець</label
+        >
+      </fieldset>
+
+      <p>
+        <button type="submit">Надіслати</button>
+        <button type="reset">Очистити</button>
+      </p>
+    </form>
+
+    <picture>
+      <source
+        media="(max-width: 467px)"
+        srcset="https://picsum.photos/300/500"
+      />
+      <img
+        src="https://picsum.photos/1000/400"
+        alt="Демонстраційне зображення"
+        style="max-width: 100%; height: auto"
+      />
+    </picture>
+  </body>
+</html>
